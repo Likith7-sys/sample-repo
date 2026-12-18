@@ -23,14 +23,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload site
+
+      # Pages must be enabled once in repository Settings > Pages.
+      # Do not call configure-pages with enablement:true: the linked GitHub
+      # App cannot create the Pages site via the repository administration API.
+      - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - name: Deploy
+
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
