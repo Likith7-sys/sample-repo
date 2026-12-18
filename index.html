@@ -1,147 +1,63 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Resume and professional profile of Liikith D Huligowda, a student at BGS College of Engineering and Technology interested in building projects, Data Science and Machine Learning.">
-  <meta name="theme-color" content="#101a3a">
-  <title>Liikith D Huligowda | Resume</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --ink: #f4f6ff;
-      --muted: #c1c9e3;
-      --soft: #a8b7e8;
-      --accent: #8db5ff;
-      --panel: rgba(16, 28, 64, .72);
-      --focus: #f8d477;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      min-width: 320px;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse at 82% 8%, rgba(75, 91, 196, .42), transparent 36rem),
-        linear-gradient(135deg, #0b1530 0%, #172451 48%, #22205a 100%);
-      line-height: 1.65;
-    }
-    a { color: var(--accent); text-underline-offset: .2em; }
-    a:hover { color: #c2d7ff; }
-    a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 4px;
-      border-radius: 5px;
-    }
-    .skip-link {
-      position: absolute; left: 1rem; top: -5rem; z-index: 10;
-      padding: .7rem 1rem; color: #101a3a; background: white; border-radius: .5rem;
-    }
-    .skip-link:focus { top: 1rem; }
-    .site-header, main, footer { width: min(100% - 2.5rem, 960px); margin-inline: auto; }
-    .site-header { padding: 1.25rem 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-    .brand { color: var(--ink); font-weight: 700; text-decoration: none; letter-spacing: .01em; }
-    nav ul { display: flex; flex-wrap: wrap; gap: 1.15rem; padding: 0; margin: 0; list-style: none; }
-    nav a { color: var(--muted); font-size: .95rem; text-decoration: none; }
-    nav a:hover { color: white; }
-    main { padding-bottom: 4rem; }
-    .hero { padding: clamp(4rem, 10vw, 7.5rem) 0 4rem; max-width: 790px; }
-    h1 { margin: 0 0 .65rem; max-width: 13ch; font-size: clamp(2.8rem, 8vw, 5.7rem); line-height: 1.02; letter-spacing: -.055em; }
-    .headline { margin: 0 0 1.35rem; color: #d5defc; font-size: clamp(1.15rem, 2.6vw, 1.55rem); line-height: 1.4; }
-    .summary { max-width: 66ch; margin: 0; color: var(--muted); font-size: 1.08rem; }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; margin-top: 2rem; }
-    .button {
-      display: inline-flex; align-items: center; justify-content: center; min-height: 46px;
-      padding: .7rem 1.05rem; border: 1px solid rgba(201, 216, 255, .38);
-      border-radius: 999px; color: var(--ink); background: rgba(255,255,255,.07);
-      font: inherit; font-weight: 650; text-decoration: none; cursor: pointer;
-    }
-    .button.primary { color: #101a3a; background: #d9e5ff; border-color: #d9e5ff; }
-    .button:hover { transform: translateY(-1px); }
-    .content-section {
-      max-width: 760px; margin-top: 1.4rem; padding: 1.65rem 1.7rem;
-      border-radius: 1.2rem; background: var(--panel);
-      box-shadow: 0 18px 50px rgba(4, 9, 28, .13);
-    }
-    h2 { margin: 0 0 .7rem; font-size: 1.45rem; letter-spacing: -.02em; }
-    .content-section p { margin: 0; color: var(--muted); }
-    .education-name { color: var(--ink) !important; font-weight: 650; }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: .5rem; }
-    footer { padding: 1rem 0 2.5rem; color: #aeb9d9; font-size: .9rem; }
-    @media (max-width: 600px) {
-      .site-header { align-items: flex-start; flex-direction: column; }
-      nav ul { gap: .8rem 1rem; }
-      .hero { padding-top: 3.5rem; }
-      .content-section { padding: 1.3rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
-    }
-    @media print {
-      :root { color-scheme: light; }
-      body { color: #111827; background: #fff !important; font-size: 11pt; }
-      .site-header, .actions, footer { display: none !important; }
-      main { width: 100%; padding: 0; }
-      .hero { padding: 0 0 1.2rem; max-width: none; }
-      h1 { color: #111827; font-size: 30pt; }
-      .headline, .summary, .content-section p { color: #303846; }
-      .content-section { max-width: none; margin: 1rem 0 0; padding: 0; background: transparent; box-shadow: none; break-inside: avoid; }
-      h2 { color: #111827; font-size: 15pt; }
-      a { color: #111827; text-decoration: none; }
-      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; overflow-wrap: anywhere; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Liikith D Huligowda — student at BGS College of Engineering and Technology, building projects, interested in Data Science and Machine Learning.">
+<meta name="theme-color" content="#101936">
+<title>Liikith D Huligowda | Resume</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f5ff;--muted:#c1cbe2;--accent:#cbd7ff;--panel:rgba(8,16,38,.72);--focus:#ffe08a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;color:var(--ink);background:radial-gradient(ellipse at 12% 8%,rgba(88,77,203,.48),transparent 38rem),radial-gradient(ellipse at 88% 18%,rgba(7,139,169,.28),transparent 34rem),linear-gradient(135deg,#080e20 0%,#121e40 52%,#202956 100%)}
+a{color:var(--accent);text-underline-offset:.2em}a:hover{color:white}a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:5px}
+.skip{position:absolute;left:1rem;top:-5rem;padding:.7rem 1rem;background:white;color:#111;border-radius:.5rem;z-index:5}.skip:focus{top:1rem}
+.wrap{width:min(100% - 2.5rem,960px);margin-inline:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0}.brand{font-weight:750;color:var(--ink);text-decoration:none}.nav{display:flex;gap:1.25rem;flex-wrap:wrap}.nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.hero{padding:clamp(4rem,10vw,7rem) 0 3.4rem;max-width:850px}h1{font-size:clamp(2.7rem,8vw,5.5rem);line-height:1.02;letter-spacing:-.055em;margin:0 0 1.1rem}.headline{font-size:clamp(1.15rem,2.5vw,1.5rem);line-height:1.4;color:#e0e7ff;margin:0 0 .7rem}.location{color:var(--muted);margin:0}.actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:1.8rem}.button{display:inline-flex;align-items:center;justify-content:center;padding:.72rem 1.1rem;border-radius:999px;border:1px solid #ffffff45;background:#ffffff12;color:var(--ink);font:inherit;font-weight:650;text-decoration:none;cursor:pointer}.button.primary{background:#dce5ff;color:#111a38;border-color:#dce5ff}
+.section{max-width:780px;margin:1.25rem 0;padding:1.7rem clamp(1.25rem,4vw,2rem);border-radius:1.25rem;background:var(--panel);box-shadow:0 18px 55px #02081724}h2{font-size:1.45rem;letter-spacing:-.02em;margin:0 0 1rem}.entry{margin:0 0 1.2rem}.entry:last-child{margin-bottom:0}.entry h3{font-size:1.05rem;margin:0 0 .15rem}.entry p,.section-copy{margin:0;color:var(--muted)}.skills{display:flex;flex-wrap:wrap;gap:.65rem}.skill{padding:.45rem .85rem;border-radius:999px;background:#ffffff17;color:#edf1ff}.contact{display:flex;gap:1rem 1.4rem;flex-wrap:wrap;overflow-wrap:anywhere}.footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media(max-width:620px){.top{align-items:flex-start;flex-direction:column}.nav{gap:.8rem 1rem}.hero{padding-top:3.5rem}.section{border-radius:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{color:#111;background:#fff!important;font-size:11pt}.top,.actions,.footer{display:none!important}.wrap{width:100%;max-width:none}.hero{padding:0 0 1rem}h1{font-size:29pt;color:#111}.headline,.location,.entry p,.section-copy{color:#333}.section{max-width:none;margin:1rem 0;padding:0;background:transparent;box-shadow:none;break-inside:avoid}h2,h3{color:#111}.skill{background:#eee;color:#111}a{color:#111;text-decoration:none}.contact a[href^="mailto:"]:after{content:""}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <a class="brand" href="#top">Liikith D Huligowda</a>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#profile">Profile</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="page-title">
-      <h1 id="page-title">LIIKITH D HULIGOWDA</h1>
-      <p class="headline">Student at BGSCET · Building Projects · Data Science and Machine Learning</p>
-      <p class="summary">A student at BGS College of Engineering and Technology whose stated interests include building projects, Data Science and Machine Learning.</p>
-      <div class="actions" aria-label="Primary actions">
-        <a class="button primary" href="https://www.linkedin.com/in/liikith-d-huligowda-210a06388/" target="_blank" rel="noopener noreferrer">View LinkedIn profile</a>
-        <a class="button" href="https://github.com/Likith7-sys" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
-        <button class="button" type="button" onclick="window.print()" aria-label="Download or print resume using the browser print dialog">Download / Print Resume</button>
-      </div>
-    </section>
-
-    <section class="content-section" id="profile" aria-labelledby="profile-title">
-      <h2 id="profile-title">Profile</h2>
-      <p>The LinkedIn headline identifies Liikith as a student at BGSCET, building projects, with Data Science and Machine Learning named as areas of interest. Further technical skills and project details are not included because they were not available in the supplied profile snapshot.</p>
-    </section>
-
-    <section class="content-section" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <p class="education-name">BGS College of Engineering and Technology</p>
-    </section>
-
-    <section class="content-section" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact &amp; Profiles</h2>
-      <div class="contact-links">
-        <a href="https://www.linkedin.com/in/liikith-d-huligowda-210a06388/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
-        <a href="https://github.com/Likith7-sys" target="_blank" rel="noopener noreferrer">GitHub profile</a>
-        <a href="https://github.com/Likith7-sys/sample-repo" target="_blank" rel="noopener noreferrer">Website source repository</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>Professional information shown here is limited to details visible in the supplied LinkedIn profile snapshot.</p>
-  </footer>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="wrap top">
+<a class="brand" href="#top">Liikith D Huligowda</a>
+<nav class="nav" aria-label="Main navigation"><a href="#profile">Profile</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+<main class="wrap" id="main">
+<section class="hero" id="top" aria-labelledby="name">
+<h1 id="name">Liikith D Huligowda</h1>
+<p class="headline">Student at BGSCET | Building Projects | Data Science and Machine Learning</p>
+<p class="location">Greater Bengaluru Area</p>
+<div class="actions">
+<a class="button primary" href="https://www.linkedin.com/in/liikith-d-huligowda-210a06388/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+<a class="button" href="https://github.com/Likith7-sys" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+<button class="button" type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+</section>
+<section class="section" id="profile" aria-labelledby="profile-heading">
+<h2 id="profile-heading">Profile</h2>
+<p class="section-copy">Student at BGS College of Engineering and Technology. The supplied LinkedIn profile describes an interest in building projects, Data Science and Machine Learning. Additional experience and project claims are not included because they are not listed in the supplied profile export.</p>
+</section>
+<section class="section" id="education" aria-labelledby="education-heading">
+<h2 id="education-heading">Education</h2>
+<article class="entry"><h3>BGS College of Engineering and Technology</h3><p>September 2025 – September 2029</p></article>
+<article class="entry"><h3>Sri Vidya Kendra THE SMART SCHOOL</h3><p>January 2011 – February 2023</p></article>
+</section>
+<section class="section" id="skills" aria-labelledby="skills-heading">
+<h2 id="skills-heading">Top Skill</h2>
+<div class="skills"><span class="skill">Analytical Skills</span></div>
+</section>
+<section class="section" id="contact" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Contact &amp; Profiles</h2>
+<div class="contact">
+<a href="mailto:liikithhuligowda237@gmail.com">liikithhuligowda237@gmail.com</a>
+<a href="https://www.linkedin.com/in/liikith-d-huligowda-210a06388/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/Likith7-sys" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</section>
+</main>
+<footer class="wrap footer">Profile details transcribed from the one-page LinkedIn PDF supplied by the profile owner.</footer>
 </body>
 </html>
